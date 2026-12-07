@@ -1,17 +1,10 @@
-# The Receipts
+# The Receipts — capability-led portfolio
+December 7, 2026 Leonardo method. Static HTML/CSS/JavaScript; no build or runtime dependencies.
 
-Ray Gomez's AI prototype portfolio, updated October 2026. Housing Navigator leads the current-work section; the portfolio contains 19 documented projects, including the archived PSI prototype.
+Open index.html locally. The three entry points are index.html, portfolio.html and method.html. Images and PDFs are local; external demos require internet.
 
-## Render deployment
+Render: retain the existing Static Site, no build command, publish directory `.`. Publication approved by Ray on December 7, 2026.
 
-- Static Site; publish directory: `.`
-- No build step, server, database or API keys required.
-- `Ray_Gomez_AI_Builder_Resume.pdf` is the current linked résumé. The older portfolio PDF is retained for continuity.
+All 19 previous portfolio project identities are preserved in the collection. Later versions are merged under their original project; 26 public project records are alphabetical, not ranked. Leonardo is the connecting method, not an extra app. A separate private inventory records the municipal-assessment recovery gap.
 
-## Résumé regeneration
-
-Install Python `reportlab`, then run `python scripts/build_resume.py` from the repository root.
-
-## Evidence
-
-Housing Navigator counts and limits are drawn from its public README and METHOD_NOTE_FINAL.md as reviewed October 16, 2026. Recorded checks are described as recorded, not independently rerun. Hackathon participation is described as a solo submission from the Carnegie Mellon hub, without an award or ranking claim.
+The November analyst/AI résumé is linked; both previous PDFs and original assets remain for link continuity. Historical project test claims are not represented as new reruns.
